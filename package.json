@@ -1,0 +1,40 @@
+{
+  "name": "instagram-ollama-bot",
+  "version": "1.0.0",
+  "description": "Connect your local Ollama to Instagram DMs and respond with AI personality",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js"
+  },
+  "keywords": [
+    "instagram",
+    "cli",
+    "ollama",
+    "ai",
+    "bot",
+    "personality",
+    "local-ai",
+    "llm",
+    "automation",
+    "messenger"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/D13604r7ur0/Free-Instagram-response-bot-.git"
+  },
+  "bugs": {
+    "url": "https://github.com/D13604r7ur0/Free-Instagram-response-bot-/issues"
+  },
+  "homepage": "https://github.com/D13604r7ur0/Free-Instagram-response-bot-#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.13.5",
+    "dotenv": "^17.3.1"
+  }
+}

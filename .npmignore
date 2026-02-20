@@ -1,0 +1,44 @@
+# Git
+.git/
+.gitignore
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Development
+node_modules/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation
+CONTRIBUTING.md
+SECURITY.md
+GUIA_RAPIDA.md
+
+# Tests and coverage
+tests/
+coverage/
+.nyc_output/
+
+# Instagram CLI
+.instagram-cli/
+instagram-cli.log
+
+# Temporary
+temp/
+tmp/
+*.tmp
